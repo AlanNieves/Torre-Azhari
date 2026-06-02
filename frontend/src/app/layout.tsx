@@ -1,6 +1,7 @@
 // src/app/layout.tsx
 import type { Metadata, Viewport } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import Navbar from "@/shared/layout/Navbar";
 import Footer from "@/shared/layout/Footer";
@@ -15,10 +16,26 @@ const inter = Inter({
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
-  variable: "--font-serif",
+  variable: "--font-playfair",
   display: "swap",
   preload: true,
   adjustFontFallback: true,
+});
+
+const baskervville = localFont({
+  src: [
+    {
+      path: "../../public/fonts/Baskervville-VariableFont_wght.ttf",
+      style: "normal",
+    },
+    {
+      path: "../../public/fonts/Baskervville-Italic-VariableFont_wght.ttf",
+      style: "italic",
+    },
+  ],
+  variable: "--font-serif",
+  display: "swap",
+  preload: true,
 });
 
 export const viewport: Viewport = {
@@ -37,8 +54,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="es" className={`${inter.variable} ${playfair.variable}`} suppressHydrationWarning data-scroll-behavior="smooth">
-      <body className="min-h-screen bg-[#1e1e1e] text-white antialiased" suppressHydrationWarning>
+    <html lang="es" className={`${inter.variable} ${playfair.variable} ${baskervville.variable}`} suppressHydrationWarning data-scroll-behavior="smooth">
+      <body className="min-h-screen bg-[#1e1e1e] text-white antialiased font-serif" suppressHydrationWarning>
         <Navbar />
         {children}
         <Footer />

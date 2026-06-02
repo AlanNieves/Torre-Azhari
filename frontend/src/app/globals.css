@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
-  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Baskervville", Georgia, serif;
+  --font-serif: "Baskervville", Georgia, serif;
 }
 
 /* Optimizaciones de performance y animaciones CSS nativas */
@@ -37,6 +37,7 @@
   
   /* Mejora de renderizado de fuentes */
   body {
+    font-family: var(--font-serif), Georgia, serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     text-rendering: optimizeLegibility;
