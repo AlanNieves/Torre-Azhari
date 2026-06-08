@@ -38,9 +38,7 @@ export default function ProjectsGrid({ projects }: ProjectsGridProps) {
                 href={
                   project.status === 'coming-soon'
                     ? '#contacto'
-                    : project.slug === 'amara'
-                      ? '/proyectos/proyectoAmara'
-                      : `/proyectos/${project.slug}`
+                    : `/proyectos/${project.slug}`
                 }
                 className="group block relative grid gap-6 overflow-hidden rounded-2xl bg-[#252525] lg:grid-cols-2 transition-all duration-300 hover:bg-[#2a2a2a] hover:shadow-2xl hover:shadow-black/40 hover:-translate-y-1"
               >

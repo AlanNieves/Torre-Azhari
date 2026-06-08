@@ -6,31 +6,13 @@ import { MapPin } from "lucide-react";
 
 const PROJECTS = [
   {
-    id: "torre-azhari",
-    title: "Torre Azhari",
+    id: "torre-nara",
+    title: "Torre Nara",
     location: "Aguascalientes, México.",
-    description: "Residencias verticales de lujo en una de las zonas más exclusivas de Aguascalientes.",
-    image: "/images/gallery/img40.jpg",
-    link: "/proyectos/torre-azhari",
+    description: "Desarrollo residencial vertical con arquitectura de vanguardia y acabados de alto nivel en una de las zonas de mayor crecimiento de la ciudad.",
+    image: "/images/TorreNara/Fachadas WEBP/Norte.jpg.jpg",
+    link: "/proyectos/torre-nara",
     linkText: "Conocer proyecto",
-  },
-  {
-    id: "amara",
-    title: "AMARA",
-    location: "Aguascalientes, México.",
-    description: "Terrenos habitacionales en un entorno natural, con plusvalía y planeación a largo plazo.",
-    image: "/images/gallery/img71.jpg",
-    link: "/proyectos/proyectoAmara",
-    linkText: "Conocer proyecto",
-  },
-  {
-    id: "proximos",
-    title: "Próximos desarrollos",
-    location: "Aguascalientes, México.",
-    description: "Nuevos proyectos en planeación, pensados para quienes buscan invertir con visión.",
-    image: "/images/gallery/img43.jpg",
-    link: "/proyectos",
-    linkText: "Próximamente",
   },
 ];
 
@@ -50,22 +32,22 @@ export default function ProjectsPreview() {
           </h2>
         </motion.div>
 
-        {/* Projects Grid */}
-        <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+        {/* Projects */}
+        <div className="grid gap-8">
           {PROJECTS.map((project, index) => (
             <motion.div
               key={project.id}
-              initial={{ opacity: 0, y: 30 }}
+              initial={{ opacity: 0, y: 40 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: index * 0.1 }}
             >
               <Link
                 href={project.link}
-                className="group block h-full overflow-hidden rounded-2xl bg-[#2a2a2a] transition-all duration-300 hover:bg-[#333333] hover:shadow-2xl hover:shadow-black/30 hover:-translate-y-2"
+                className="group block relative grid overflow-hidden rounded-2xl bg-[#252525] lg:grid-cols-2 transition-all duration-300 hover:bg-[#2a2a2a] hover:shadow-2xl hover:shadow-black/40 hover:-translate-y-1"
               >
                 {/* Image */}
-                <div className="aspect-[4/3] overflow-hidden">
+                <div className="relative aspect-[4/3] overflow-hidden lg:aspect-auto">
                   <img
                     src={project.image}
                     alt={project.title}
@@ -74,18 +56,18 @@ export default function ProjectsPreview() {
                 </div>
 
                 {/* Content */}
-                <div className="p-6">
-                  <h3 className="mb-2 font-serif text-2xl font-light text-white transition-colors group-hover:text-white/90">
+                <div className="flex flex-col justify-center p-8 lg:p-12">
+                  <h3 className="mb-3 font-serif text-3xl font-light text-white lg:text-4xl transition-colors group-hover:text-white/90">
                     {project.title}
                   </h3>
-                  <div className="mb-4 flex items-center gap-2 text-gray-400 transition-colors group-hover:text-gray-300">
+                  <div className="mb-4 flex items-center gap-2 text-sm text-white/60 transition-colors group-hover:text-white/70">
                     <MapPin size={16} />
-                    <span className="text-sm">{project.location}</span>
+                    <span>{project.location}</span>
                   </div>
-                  <p className="mb-6 text-sm leading-relaxed text-gray-400 transition-colors group-hover:text-gray-300">
+                  <p className="mb-8 text-base leading-relaxed text-white/70 transition-colors group-hover:text-white/80">
                     {project.description}
                   </p>
-                  <span className="inline-block text-sm font-light text-white transition-all group-hover:text-white/90">
+                  <span className="inline-flex w-fit items-center gap-2 rounded-full border-2 border-white bg-white px-8 py-3.5 text-sm font-semibold text-[#1e1e1e] transition-all group-hover:bg-transparent group-hover:text-white">
                     {project.linkText}
                   </span>
                 </div>

@@ -20,19 +20,12 @@ export default function Footer() {
           {/* Brand Column */}
           <div>
             <div className="mb-6">
-              <div className="flex items-center gap-3">
-                <Image
-                  src="/logos/TorreAzhariLogo.svg"
-                  alt="Azhari Logo"
-                  width={48}
-                  height={48}
-                  className="h-12 w-12 object-contain"
-                  style={{ filter: 'brightness(0) invert(1)' }}
-                />
-                <span className="font-serif text-2xl font-normal tracking-tight text-white">
-                  Azhari
-                </span>
-              </div>
+              <img
+                src="/images/logos/1_AZHARI-DESARROLLOS.webp"
+                alt="Azhari Desarrollos"
+                className="h-10 w-auto object-contain"
+                style={{ filter: 'invert(1)' }}
+              />
             </div>
             <p className="mb-6 text-sm leading-relaxed text-gray-400">
               Desarrollos inmobiliarios que combinan visión, calidad y plusvalía. 

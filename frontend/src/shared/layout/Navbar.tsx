@@ -38,18 +38,13 @@ export default function Navbar() {
     >
       <nav className="mx-auto flex h-20 max-w-7xl items-center justify-between px-6 lg:px-12">
         {/* Logo con imagen y texto */}
-        <Link href="/" className="flex items-center gap-3 group">
+        <Link href="/" className="flex items-center group">
           <img
-            src="/logos/TorreAzhariLogo.svg"
-            alt="Azhari Logo"
-            width={56}
-            height={56}
-            className="h-14 w-14 object-contain"
-            style={{ filter: 'brightness(0) invert(1)' }}
+            src="/images/logos/1_AZHARI-DESARROLLOS.webp"
+            alt="Azhari Desarrollos"
+            className="h-10 w-auto object-contain transition-opacity group-hover:opacity-80"
+            style={{ filter: 'invert(1)' }}
           />
-          <span className="font-serif text-2xl font-normal tracking-tight text-white group-hover:opacity-80 transition-opacity">
-            Azhari
-          </span>
         </Link>
 
         {/* Desktop Navigation */}
